@@ -22,6 +22,6 @@ Information scientists should be scientists that use the scientific model to inf
 Do they have strong company understanding?
 It is something to know math and the science behind analysing enormous data sets. Someone having a foundation in business is going to be better at seeing trends that can help your company.
 
-Also Read :-[Data Science Tutorials on GitHub](http://www.analyticsvidhya.com/blog/2015/07/github-special-data-scientists-to-follow-best-tutorials/)
+Also Read :-[Top Data Scientists to Follow on GitHub](http://www.analyticsvidhya.com/blog/2015/07/github-special-data-scientists-to-follow-best-tutorials/)
 
 If you have hired one for the business or are a data scientist, what other characteristics can you add to the list? What distinguishes a data scientist that is good from a fair one? I had adore to hear your ideas in the comments. Thanks
